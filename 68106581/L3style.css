@@ -1,0 +1,60 @@
+/* import ฟอนต์ (ตามโจทย์ ห้ามใช้ link) */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Kanit', sans-serif;
+
+    /* พื้นหลัง */
+    background-color: #b197e6;
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.25'%3E%3Cpath d='M40 40c0-11.046 8.954-20 20-20v20H40z'/%3E%3C/g%3E%3C/svg%3E");
+
+    /* จัดกลางหน้า */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* หัวข้อ */
+h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.student {
+    text-align: center;
+    font-weight: 400;
+}
+
+.order {
+    margin-bottom: 20px;
+}
+
+/* กล่องตรงกลาง */
+.card {
+    background: #ffffff;
+    width: 360px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+    font-weight: 700;
+}
+
+.count {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+/* ช่อง input */
+input {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
